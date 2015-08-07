@@ -1,4 +1,4 @@
-# Projektdiscription
+# Projectdiscription
 This Project is about designing, building and measure of a helmholtzresonator. The need for that is given by the room-modes of the lab of the audio department of the university of Rostock.
 
 # Projectplanning
